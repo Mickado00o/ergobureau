@@ -103,9 +103,9 @@
             if (t.includes("projecteur") || t.includes("tv") || t.includes("caméra")) return "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80";
             if (t.includes("enceinte") || t.includes("jbl")) return "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80";
             if (t.includes("vélo") || t.includes("rameur") || t.includes("haltère") || t.includes("marche") || t.includes("yoga") || t.includes("massage")) return "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80";
-            if (art.cat === "Tech") return "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=600&q=80";
-            if (art.cat === "Maison") return "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=80";
-            if (art.cat === "Bureau") return "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80";
+            if (art.categorie === "Tech") return "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=600&q=80";
+            if (art.categorie === "Maison") return "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=80";
+            if (art.categorie === "Bureau") return "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80";
             return "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=600&q=80";
         }
 
@@ -141,7 +141,7 @@
         function applyFilters() {
             const q = document.getElementById('search').value.toLowerCase();
             filteredArticles = allArticles.filter(art => {
-                const matchCat = (currentCategory === 'Tout' || art.cat === currentCategory);
+                const matchCat = (currentCategory === 'Tout' || art.categorie === currentCategory);
                 const matchSearch = art.titre.toLowerCase().includes(q) || art.gagnant.toLowerCase().includes(q) || art.resume.toLowerCase().includes(q);
                 return matchCat && matchSearch;
             });
@@ -170,7 +170,7 @@
                     <div>
                         <div class="relative h-48 overflow-hidden bg-slate-100">
                             <img src="${imgUrl}" alt="${art.gagnant}" loading="lazy" class="card-img w-full h-full object-cover">
-                            <span class="absolute top-3 left-3 text-[11px] font-extrabold uppercase tracking-wider bg-white/95 backdrop-blur text-indigo-700 px-3 py-1 rounded-full shadow-sm">${art.cat}</span>
+                            <span class="absolute top-3 left-3 text-[11px] font-extrabold uppercase tracking-wider bg-white/95 backdrop-blur text-indigo-700 px-3 py-1 rounded-full shadow-sm">${art.categorie}</span>
                             <span class="absolute bottom-3 right-3 text-xs font-extrabold bg-slate-900/90 text-white px-3 py-1 rounded-lg">${art.prix}</span>
                         </div>
 
@@ -190,7 +190,7 @@
                                     <span class="text-indigo-700">${art.gagnant}</span>
                                 </div>
                                 <ul class="text-xs text-slate-700 space-y-1.5">
-                                    ${art.points.map(pt => `<li class="flex items-start gap-1.5"><span class="text-emerald-600 font-bold">✓</span><span>${pt}</span></li>`).join('')}
+                                    ${art.pointsForts.map(pt => `<li class="flex items-start gap-1.5"><span class="text-emerald-600 font-bold">✓</span><span>${pt}</span></li>`).join('')}
                                 </ul>
                             </div>
                         </div>
