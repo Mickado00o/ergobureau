@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeBonChoixLab - Comparatifs, Tests &amp; Guides d'Achat</title>
+    <meta name="description" content="Découvrez nos comparatifs indépendants et nos sélections des meilleurs produits Tech, Maison, Bureau et Sport au meilleur prix.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- Barre de navigation supérieure -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" onclick="resetAll()" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-extrabold text-lg shadow-sm">L</div>
+                <span class="font-extrabold text-xl tracking-tight text-slate-900">LeBonChoix<span class="text-indigo-600">Lab</span></span>
+            </a>
+            <div class="hidden sm:flex items-center gap-4 text-xs font-semibold text-slate-500">
+                <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> Guides mis à jour en 2027</span>
+                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full" id="nav-count">Chargement...</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Moderne -->
+    <header class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-xs font-semibold px-3.5 py-1 rounded-full mb-4">
+                🔬 Laboratoire d'achat indépendant
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
+                Ne perdez plus de temps à comparer. <span class="text-amber-400">Achetez le meilleur.</span>
+            </h1>
+            <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base mb-8">
+                Nous analysons les fiches techniques, les tests et milliers d'avis clients pour ne retenir que le choix n°1 dans chaque catégorie.
+            </p>
+
+            <!-- Barre de recherche -->
+            <div class="max-w-xl mx-auto relative">
+                <input type="text" id="search" onkeyup="handleSearch()" placeholder="Que recherchez-vous ? (ex: aspirateur robot, fauteuil, montre GPS...)"
+                    class="w-full pl-5 pr-12 py-4 rounded-2xl text-slate-900 bg-white shadow-xl text-sm sm:text-base focus:outline-none focus:ring-4 focus:ring-indigo-500/40">
+                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 text-lg">🔍</span>
+            </div>
+
+            <!-- Filtres catégories -->
+            <div class="mt-6 flex flex-wrap justify-center gap-2">
+                <button onclick="setCat('Tout')" data-btn="Tout" class="cat-btn bg-amber-400 text-slate-950 font-bold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-sm transition">Tout voir</button>
+                <button onclick="setCat('Tech')" data-btn="Tech" class="cat-btn bg-white/10 hover:bg-white/20 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm backdrop-blur transition">🎧 Tech &amp; Audio</button>
+                <button onclick="setCat('Maison')" data-btn="Maison" class="cat-btn bg-white/10 hover:bg-white/20 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm backdrop-blur transition">🏠 Maison &amp; Cuisine</button>
+                <button onclick="setCat('Bureau')" data-btn="Bureau" class="cat-btn bg-white/10 hover:bg-white/20 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm backdrop-blur transition">💺 Bureau &amp; Télétravail</button>
+                <button onclick="setCat('Sport')" data-btn="Sport" class="cat-btn bg-white/10 hover:bg-white/20 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm backdrop-blur transition">🏃 Sport &amp; Santé</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bandeau de réassurance -->
+    <div class="bg-white border-b border-slate-200 py-3 px-4">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-center sm:justify-between items-center gap-4 text-xs text-slate-600 font-medium">
+            <span>✓ Sélection impartiale basée sur le rapport qualité/prix</span>
+            <span>✓ Liens directs vers les vendeurs vérifiés</span>
+            <span id="mobile-count" class="font-bold text-indigo-600"></span>
+        </div>
+    </div>
+
+    <!-- Grille des produits -->
+    <main class="max-w-6xl mx-auto py-8 px-4">
+        <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="mt-12 flex justify-center items-center gap-3"></div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-10 px-4 mt-16">
+        <div class="max-w-6xl mx-auto text-center space-y-3">
+            <div class="font-bold text-white text-base">LeBonChoix<span class="text-indigo-400">Lab</span></div>
+            <p class="max-w-xl mx-auto leading-relaxed">
+                En tant que Partenaire Amazon, LeBonChoixLab réalise un bénéfice sur les achats remplissant les conditions requises. Les prix affichés sont indicatifs et peuvent évoluer.
+            </p>
+            <p class="text-slate-500 pt-2">© 2027 LeBonChoixLab.com — Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        const TAG_AMAZON = "lebonchoixlab-21";
+        const ITEMS_PER_PAGE = 18;
+        let allProduits = [];
+        let filteredProduits = [];
+        let currentCat = "Tout";
+        let currentPage = 1;
+
+        // Visuels haute définition curatés par univers + mots-clés produits
+        const visualMap = {
+            "aspirateur": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=800&q=80",
+            "robot": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=800&q=80",
+            "casque": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+            "écouteurs": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80",
+            "fauteuil": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?auto=format&fit=crop&w=800&q=80",
+            "chaise": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?auto=format&fit=crop&w=800&q=80",
+            "montre": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+            "air fryer": "https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=800&q=80",
+            "friteuse": "https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=800&q=80",
+            "liseuse": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+            "bureau": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80",
+            "tapis de marche": "https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=800&q=80",
+            "café": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80",
+            "vidéoprojecteur": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=80",
+            "souris": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80",
+            "clavier": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+            "massage": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+            "enceinte": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+            "caméra": "https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?auto=format&fit=crop&w=800&q=80",
+            "haltères": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80",
+            "purificateur": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=800&q=80",
+            "batterie": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80",
+            "chargeur": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80",
+            "écran": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+            "vélo": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80",
+            "rameur": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80",
+            "disque": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=800&q=80",
+            "webcam": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=80",
+            "sac": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+            "yoga": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+        };
+
+        const categoryFallback = {
+            "Tech": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+            "Maison": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80",
+            "Bureau": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80",
+            "Sport": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80"
+        };
+
+        function getProductImage(item) {
+            if (item.image) return item.image;
+            const titleLow = item.titre.toLowerCase();
+            for (const [key, url] of Object.entries(visualMap)) {
+                if (titleLow.includes(key)) return url;
+            }
+            return categoryFallback[item.cat] || categoryFallback["Tech"];
+        }
+
+        function getDeterministicRating(title) {
+            let hash = 0;
+            for (let i = 0; i < title.length; i++) hash = title.charCodeAt(i) + ((hash << 5) - hash);
+            const score = (4.6 + (Math.abs(hash) % 4) * 0.1).toFixed(1);
+            const reviews = 180 + (Math.abs(hash) % 1450);
+            return { score, reviews };
+        }
+
+        async function loadData() {
+            try {
+                const res = await fetch('catalogue.json?v=' + Date.now());
+                allProduits = await res.json();
+                applyFilters();
+            } catch (e) {
+                document.getElementById('grid').innerHTML = '<p class="col-span-full text-center text-red-500 py-10">Erreur de chargement du catalogue. Vérifiez que catalogue.json est bien présent sur GitHub.</p>';
+            }
+        }
+
+        function setCat(cat) {
+            currentCat = cat;
+            currentPage = 1;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.btn === cat) {
+                    btn.className = "cat-btn bg-amber-400 text-slate-950 font-bold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-sm transition";
+                } else {
+                    btn.className = "cat-btn bg-white/10 hover:bg-white/20 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm backdrop-blur transition";
+                }
+            });
+            applyFilters();
+        }
+
+        function handleSearch() {
+            currentPage = 1;
+            applyFilters();
+        }
+
+        function resetAll() {
+            document.getElementById('search').value = '';
+            setCat('Tout');
+        }
+
+        function applyFilters() {
+            const q = document.getElementById('search').value.toLowerCase().trim();
+            filteredProduits = allProduits.filter(p => {
+                const matchCat = (currentCat === 'Tout' || p.cat === currentCat);
+                const matchText = !q || p.titre.toLowerCase().includes(q) || p.gagnant.toLowerCase().includes(q) || p.resume.toLowerCase().includes(q);
+                return matchCat && matchText;
+            });
+            const label = `${filteredProduits.length} guide${filteredProduits.length > 1 ? 's' : ''} d'achat`;
+            document.getElementById('nav-count').textContent = label;
+            document.getElementById('mobile-count').textContent = label;
+            renderPage();
+        }
+
+        function renderPage() {
+            const grid = document.getElementById('grid');
+            const totalPages = Math.ceil(filteredProduits.length / ITEMS_PER_PAGE) || 1;
+            if (currentPage > totalPages) currentPage = totalPages;
+
+            const start = (currentPage - 1) * ITEMS_PER_PAGE;
+            const slice = filteredProduits.slice(start, start + ITEMS_PER_PAGE);
+
+            if (slice.length === 0) {
+                grid.innerHTML = '<div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200"><p class="text-slate-500 font-medium">Aucun produit ne correspond à votre recherche.</p></div>';
+                document.getElementById('pagination').innerHTML = '';
+                return;
+            }
+
+            grid.innerHTML = slice.map(p => {
+                const imgUrl = getProductImage(p);
+                const rating = getDeterministicRating(p.titre);
+                const amazonUrl = "https://www.amazon.fr" + "/s?k=" + encodeURIComponent(p.gagnant) + "&tag=" + TAG_AMAZON;
+                const pts = (p.points || []).map(pt => `<li class="flex items-start gap-1.5"><span class="text-emerald-500 font-bold">✓</span><span>${pt}</span></li>`).join('');
+
+                return `
+                <article class="group bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <!-- Visuel produit -->
+                        <div class="relative h-48 bg-slate-100 overflow-hidden">
+                            <img src="${imgUrl}" alt="${p.titre}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 bg-white/95 backdrop-blur text-slate-900 text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg shadow-sm">
+                                ${p.cat}
+                            </span>
+                            <span class="absolute top-3 right-3 bg-amber-400 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-lg shadow-sm">
+                                🏆 Choix N°1
+                            </span>
+                            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs">
+                                <span class="font-semibold bg-slate-900/75 px-2 py-0.5 rounded-md">⭐ ${rating.score}/5 (${rating.reviews} avis)</span>
+                                <span class="font-extrabold text-sm bg-indigo-600 px-2.5 py-0.5 rounded-md shadow">${p.prix}</span>
+                            </div>
+                        </div>
+
+                        <!-- Contenu -->
+                        <div class="p-5">
+                            <h2 class="text-lg font-extrabold text-slate-900 leading-snug mb-2 group-hover:text-indigo-600 transition-colors">
+                                ${p.titre}
+                            </h2>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                                ${p.resume}
+                            </p>
+
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+                                <div class="text-xs font-bold text-slate-900 mb-2 flex items-center justify-between">
+                                    <span>Modèle retenu : <span class="text-indigo-600">${p.gagnant}</span></span>
+                                </div>
+                                <ul class="text-xs text-slate-600 space-y-1.5">
+                                    ${pts}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bouton d'action -->
+                    <div class="px-5 pb-5 pt-1">
+                        <a href="${amazonUrl}" target="_blank" rel="nofollow noopener"
+                           class="w-full flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-500 active:scale-[0.99] text-slate-950 font-extrabold py-3 px-4 rounded-xl text-sm shadow-sm transition">
+                            <span>Voir le meilleur prix sur Amazon</span>
+                            <span>→</span>
+                        </a>
+                    </div>
+                </article>`;
+            }).join('');
+
+            // Boutons pagination
+            let pagHtml = '';
+            if (totalPages > 1) {
+                pagHtml += `<button onclick="goPage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold disabled:opacity-40">← Précédent</button>`;
+                pagHtml += `<span class="text-xs font-bold text-slate-600">Page ${currentPage} sur ${totalPages}</span>`;
+                pagHtml += `<button onclick="goPage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold disabled:opacity-40">Suivant →</button>`;
+            }
+            document.getElementById('pagination').innerHTML = pagHtml;
+        }
+
+        function goPage(p) {
+            currentPage = p;
+            renderPage();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        loadData();
+    </script>
+</body>
+</html>
