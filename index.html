@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ErgoBureau - Comparatif Télétravail</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://tailwindcss.com"></script>
+</head>
 <body class="bg-slate-50 text-slate-800 font-sans">
     <header class="bg-indigo-600 text-white py-10 px-4 text-center shadow-md">
         <h1 class="text-3xl font-bold mb-2">ErgoBureau</h1>
@@ -31,23 +32,24 @@
 
     <script>
         const articles = [
-            { titre: "Meilleur fauteuil ergonomique moins de 300 €", categorie: "Assise", resume: "Comparatif des modèles offrant le meilleur soutien lombaire.", gagnant: "Sihoo M57", prix: "229 €", pointsForts: ["Soutien lombaire 2D", "Maille respirante", "Accoudoirs 3D"], lien: "https://amazon.fr" },
-            { titre: "Souris verticale vs Souris classique", categorie: "Accessoires", resume: "Évitez les tendinites du poignet avec une souris sans fil.", gagnant: "Logitech Lift", prix: "79 €", pointsForts: ["Angle à 57°", "Clics silencieux", "Autonomie 24 mois"], lien: "https://amazon.fr" },
-            { titre: "Top 3 des bureaux assis-debout électriques", categorie: "Bureau", resume: "Alternez position assise et debout pour booster votre énergie.", gagnant: "FlexiSpot E7", prix: "399 €", pointsForts: ["Double moteur silencieux", "Charge max 125 kg", "4 hauteurs mémorisées"], lien: "https://amazon.fr" },
-            { titre: "Meilleur bras articulé pour écran PC lourd", categorie: "Écran", resume: "Placez votre moniteur à hauteur des yeux sans effort.", gagnant: "Ergotron LX", prix: "165 €", pointsForts: ["Garantie 10 ans", "Fluidité parfaite", "Gestion des câbles"], lien: "https://amazon.fr" },
-            { titre: "Quel repose-pieds ergonomique choisir ?", categorie: "Assise", resume: "Améliorez votre circulation sanguine et votre posture assise.", gagnant: "Kensington SoleMate", prix: "45 €", pointsForts: ["Inclinaison réglable", "Surface antidérapante", "Très robuste"], lien: "https://amazon.fr" },
-            { titre: "Meilleur clavier ergonomique divisé", categorie: "Accessoires", resume: "Tapez naturellement avec un clavier incurvé.", gagnant: "Logitech Ergo K860", prix: "119 €", pointsForts: ["Repose-poignets rembourré", "Bluetooth et USB", "Frappe silencieuse"], lien: "https://amazon.fr" },
-            { titre: "Meilleure barre lumineuse d'écran (ScreenBar)", categorie: "Écran", resume: "Éclairez votre bureau sans aucun reflet sur l'écran.", gagnant: "BenQ ScreenBar Halo", prix: "169 €", pointsForts: ["Molette sans fil", "Rétroéclairage d'ambiance", "Ajustement auto"], lien: "https://amazon.fr" },
-            { titre: "Top 3 des tapis anti-fatigue bureau debout", categorie: "Bureau", resume: "Réduisez la pression sur vos talons en position debout.", gagnant: "Topo Comfort Mat", prix: "115 €", pointsForts: ["Reliefs ergonomiques", "Mousse haute densité", "Facile à déplacer"], lien: "https://amazon.fr" },
-            { titre: "Meilleur support d'ordinateur portable ventilé", categorie: "Écran", resume: "Rehaussez votre PC portable au niveau du regard.", gagnant: "Rain Design mStand", prix: "59 €", pointsForts: ["Aluminium massif", "Stabilité parfaite", "Passage de câbles"], lien: "https://amazon.fr" },
-            { titre: "Meilleur coussin lombaire chaise de bureau", categorie: "Assise", resume: "Transformez n'importe quelle chaise en siège ergonomique.", gagnant: "Feagar Lombaire", prix: "32 €", pointsForts: ["Mémoire de forme", "Sangles réglables", "Housse lavable"], lien: "https://amazon.fr" },
-            { titre: "Meilleur tabouret ergonomique assis-genoux", categorie: "Assise", resume: "Gardez le dos droit naturellement sans effort.", gagnant: "Varier Variable Balans", prix: "349 €", pointsForts: ["Bois de hêtre courbé", "Mouvement constant", "Design scandinave"], lien: "https://amazon.fr" },
-            { titre: "Meilleure station d'accueil USB-C", categorie: "Accessoires", resume: "Branchez deux écrans et vos accessoires avec un seul câble.", gagnant: "CalDigit TS4", prix: "399 €", pointsForts: ["18 ports", "Charge rapide 98W", "Mac et Windows"], lien: "https://amazon.fr" },
-            { titre: "Meilleur tapis de marche sous bureau", categorie: "Bureau", resume: "Marchez tout en travaillant depuis chez vous.", gagnant: "WalkingPad A1 Pro", prix: "449 €", pointsForts: ["Pliable en deux", "Moteur silencieux", "Télécommande incluse"], lien: "https://amazon.fr" },
-            { titre: "Meilleur fauteuil ergonomique haut de gamme", categorie: "Assise", resume: "La référence mondiale pour travailler 8h par jour.", gagnant: "Herman Miller Aeron", prix: "1 450 €", pointsForts: ["Garantie 12 ans", "Maille respirante", "Soutien lombaire avancé"], lien: "https://amazon.fr" }
+            { titre: "Meilleur fauteuil ergonomique moins de 300 €", categorie: "Assise", resume: "Comparatif des modèles offrant le meilleur soutien lombaire.", gagnant: "Sihoo M57", prix: "229 €", pointsForts: ["Soutien lombaire 2D", "Maille respirante", "Accoudoirs 3D"] },
+            { titre: "Souris verticale vs Souris classique", categorie: "Accessoires", resume: "Évitez les tendinites du poignet avec une souris sans fil.", gagnant: "Logitech Lift", prix: "79 €", pointsForts: ["Angle à 57°", "Clics silencieux", "Autonomie 24 mois"] },
+            { titre: "Top 3 des bureaux assis-debout électriques", categorie: "Bureau", resume: "Alternez position assise et debout pour booster votre énergie.", gagnant: "FlexiSpot E7", prix: "399 €", pointsForts: ["Double moteur silencieux", "Charge max 125 kg", "4 hauteurs mémorisées"] },
+            { titre: "Meilleur bras articulé pour écran PC lourd", categorie: "Écran", resume: "Placez votre moniteur à hauteur des yeux sans effort.", gagnant: "Ergotron LX", prix: "165 €", pointsForts: ["Garantie 10 ans", "Fluidité parfaite", "Gestion des câbles"] },
+            { titre: "Quel repose-pieds ergonomique choisir ?", categorie: "Assise", resume: "Améliorez votre circulation sanguine et votre posture assise.", gagnant: "Kensington SoleMate", prix: "45 €", pointsForts: ["Inclinaison réglable", "Surface antidérapante", "Très robuste"] },
+            { titre: "Meilleur clavier ergonomique divisé", categorie: "Accessoires", resume: "Tapez naturellement avec un clavier incurvé.", gagnant: "Logitech Ergo K860", prix: "119 €", pointsForts: ["Repose-poignets rembourré", "Bluetooth et USB", "Frappe silencieuse"] },
+            { titre: "Meilleure barre lumineuse d'écran (ScreenBar)", categorie: "Écran", resume: "Éclairez votre bureau sans aucun reflet sur l'écran.", gagnant: "BenQ ScreenBar Halo", prix: "169 €", pointsForts: ["Molette sans fil", "Rétroéclairage d'ambiance", "Ajustement auto"] },
+            { titre: "Top 3 des tapis anti-fatigue bureau debout", categorie: "Bureau", resume: "Réduisez la pression sur vos talons en position debout.", gagnant: "Topo Comfort Mat", prix: "115 €", pointsForts: ["Reliefs ergonomiques", "Mousse haute densité", "Facile à déplacer"] },
+            { titre: "Meilleur support d'ordinateur portable ventilé", categorie: "Écran", resume: "Rehaussez votre PC portable au niveau du regard.", gagnant: "Rain Design mStand", prix: "59 €", pointsForts: ["Aluminium massif", "Stabilité parfaite", "Passage de câbles"] },
+            { titre: "Meilleur coussin lombaire chaise de bureau", categorie: "Assise", resume: "Transformez n'importe quelle chaise en siège ergonomique.", gagnant: "Feagar Lombaire", prix: "32 €", pointsForts: ["Mémoire de forme", "Sangles réglables", "Housse lavable"] },
+            { titre: "Meilleur tabouret ergonomique assis-genoux", categorie: "Assise", resume: "Gardez le dos droit naturellement sans effort.", gagnant: "Varier Variable Balans", prix: "349 €", pointsForts: ["Bois de hêtre courbé", "Mouvement constant", "Design scandinave"] },
+            { titre: "Meilleure station d'accueil USB-C", categorie: "Accessoires", resume: "Branchez deux écrans et vos accessoires avec un seul câble.", gagnant: "CalDigit TS4", prix: "399 €", pointsForts: ["18 ports", "Charge rapide 98W", "Mac et Windows"] },
+            { titre: "Meilleur tapis de marche sous bureau", categorie: "Bureau", resume: "Marchez tout en travaillant depuis chez vous.", gagnant: "WalkingPad A1 Pro", prix: "449 €", pointsForts: ["Pliable en deux", "Moteur silencieux", "Télécommande incluse"] },
+            { titre: "Meilleur fauteuil ergonomique haut de gamme", categorie: "Assise", resume: "La référence mondiale pour travailler 8h par jour.", gagnant: "Herman Miller Aeron", prix: "1 450 €", pointsForts: ["Garantie 12 ans", "Maille respirante", "Soutien lombaire avancé"] }
         ];
 
         function renderArticles(data) {
+            const baseUrl = "https://amazon.fr";
             document.getElementById('articles-grid').innerHTML = data.map(art => `
                 <article class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between">
                     <div>
@@ -64,7 +66,7 @@
                             </ul>
                         </div>
                     </div>
-                    <a href="${https://amazon.frs?k=${encodeURIComponent(art.gagnant)}&tag=VOTRE-ID}" target="_blank" rel="nofollow noopener" class="block text-center bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2.5 px-4 rounded-lg text-sm">
+                    <a href="${baseUrl + encodeURIComponent(art.gagnant)}" target="_blank" rel="nofollow noopener" class="block text-center bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold py-2.5 px-4 rounded-lg text-sm">
                         Voir le prix sur Amazon →
                     </a>
                 </article>
