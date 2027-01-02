@@ -1,4 +1,40 @@
 [
+    {
+    "titre": "Meilleur nettoyeur détacheur vapeur canapé & tapis (2027)",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "resume": "Éliminez instantanément les taches tenaces sur vos canapés en tissu, matelas, tapis et sièges de voiture grâce à l'injection-extraction.",
+    "intro": "Une tache de café sur le canapé ou un accident d'animal sur le tapis ? Les détacheurs par injection-extraction pulvérisent une solution nettoyante en profondeur avant d'aspirer l'eau sale. Voici les 3 modèles les plus efficaces.",
+    "podium": [
+      {
+        "nom": "Bissell SpotClean ProHeat",
+        "verdict": "La référence compacte et abordable qui maintient l'eau à température constante pour dissoudre les taches incrustées.",
+        "plus": ["Technologie HeatWave (eau chaude constante)", "Format léger et facile à ranger", "Très efficace sur taches fraîches et poils"],
+        "moins": ["Niveau sonore assez élevé (74 dB)"],
+        "lien": ""
+      },
+      {
+        "nom": "Shark StainStriker PX200EUT",
+        "verdict": "Le challenger redoutable doté d'une double formule nettoyante activée à la volée et d'un outil spécial poils d'animaux.",
+        "plus": ["Puissance d'aspiration impressionnante", "Réservoirs faciles à vider et rincer", "Séchage rapide des tissus"],
+        "moins": ["Cordon d'alimentation un peu court"],
+        "lien": ""
+      },
+      {
+        "nom": "Bissell SpotClean HydroSteam Pro",
+        "verdict": "Le modèle ultime qui ajoute la vraie vapeur haute température (jusqu'à 100 °C) pour désinfecter et décoller les graisses.",
+        "plus": ["Action vapeur + lavage + aspiration", "Élimine les taches collantes et huileuses", "Grande capacité des réservoirs"],
+        "moins": ["Plus lourd et budget supérieur"],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Privilégiez un appareil avec deux réservoirs séparés (eau propre et eau sale) pour ne jamais réétaler la saleté.",
+      "Vérifiez la longueur du tuyau flexible (minimum 1,5 m) pour atteindre facilement le haut des matelas ou les sièges auto.",
+      "Optez pour un modèle avec maintien de chaleur ou vapeur si vous devez traiter des taches anciennes ou grasses."
+    ]
+  },
   {
     "titre": "Meilleur aspirateur robot laveur autonome (2027)",
     "categorie": "Maison",
