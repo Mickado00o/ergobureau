@@ -188,7 +188,15 @@
                         </div>
                         <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4 leading-tight">${g.titre}</h1>
                         <p class="text-slate-700 text-sm md:text-base leading-relaxed mb-8 bg-slate-50 p-4 rounded-xl border-l-4 border-indigo-600">${g.intro}</p>
-
+                        <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 my-6 shadow-md">
+    <div class="flex justify-between items-center mb-3">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">⚡ Comparatif Express</span>
+        <button onclick="navigator.share ? navigator.share({title: '${g.titre.replace(/'/g, "\\'")}', url: 'https://lebonchoixlab.com'}) : navigator.clipboard.writeText('https://lebonchoixlab.com')" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1 rounded-lg font-semibold">📤 Partager ce guide</button>
+    </div>
+    <div class="divide-y divide-slate-800 text-xs">
+        ${g.podium.map((p, i) => `<div class="py-2.5 flex justify-between items-center gap-2"><div><span class="text-indigo-300 font-bold block">${badges[i]}</span><span class="font-bold text-sm">${p.nom}</span></div><a href="${getAmazonUrl(p)}" target="_blank" rel="nofollow noopener" class="shrink-0 bg-amber-400 text-slate-950 font-extrabold px-3 py-2 rounded-lg">Voir →</a></div>`).join('')}
+    </div>
+</div>
                         <h2 class="text-xl font-extrabold text-slate-900 mb-5">Notre podium des 3 meilleurs modèles</h2>
                         <div class="space-y-6 mb-10">
                             ${g.podium.map((p, i) => `
