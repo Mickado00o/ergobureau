@@ -79,12 +79,21 @@
             if (item.lien && item.lien.trim() !== "") return item.lien;
             return "https://www.amazon.fr/s?k=" + encodeURIComponent(item.nom) + "&tag=" + TAG;
         }
-
         function getImgUrl(guide) {
             if (guide.image && guide.image.trim() !== "") return guide.image;
+            const t = (guide.titre || "").toLowerCase();
+            const u = "https://unsplash.com";
+            const q = "?auto=format&fit=crop&w=800&q=80";
+            if (t.includes("poele") || t.includes("poêle") || t.includes("casserole")) return u + "1584990347449-a2d4c2c044c9" + q;
+            if (t.includes("serviette") || t.includes("bain") || t.includes("douche")) return u + "1616627561839-074385245ff6" + q;
+            if (t.includes("chargeur") || t.includes("cable") || t.includes("câble") || t.includes("batterie") || t.includes("pile")) return u + "1583863788434-e58a36330cf0" + q;
+            if (t.includes("cafe") || t.includes("café") || t.includes("bouilloire") || t.includes("carafe") || t.includes("filtre") || t.includes("papier")) return u + "1517668808822-9ebb02f2a0e6" + q;
+            if (t.includes("oreiller") || t.includes("matelas") || t.includes("couette")) return u + "1522771739844-6a9f6d5f14af" + q;
+            if (t.includes("casque") || t.includes("ecouteur") || t.includes("écouteur") || t.includes("enceinte")) return u + "1505740420928-5e560c06d30e" + q;
+            if (t.includes("ecran") || t.includes("écran") || t.includes("clavier") || t.includes("souris") || t.includes("bureau") || t.includes("fauteuil")) return u + "1593642632823-8f785ba67e45" + q;
+            if (t.includes("montre") || t.includes("course") || t.includes("velo") || t.includes("vélo") || t.includes("sport") || t.includes("balance")) return u + "1517836357463-d25dfeac3438" + q;
             return fallbackImages[guide.categorie] || fallbackImages["Tech"];
         }
-
         async function init() {
             try {
                 const res = await fetch("catalogue.json?v=" + Date.now());
