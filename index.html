@@ -82,7 +82,7 @@
         function getImgUrl(guide) {
             if (guide.image && guide.image.trim() !== "") return guide.image;
             const t = (guide.titre || "").toLowerCase();
-            const u = "https://images." + "https://unsplash.com";
+            const u = fallbackImages["Maison"].split("15569")[0];";
             const q = "?auto=format&fit=crop&w=800&q=80";
             if (t.includes("poele") || t.includes("poêle") || t.includes("casserole")) return u + "1584990347449-a2d4c2c044c9" + q;
             if (t.includes("serviette") || t.includes("bain") || t.includes("douche")) return u + "1616627561839-074385245ff6" + q;
