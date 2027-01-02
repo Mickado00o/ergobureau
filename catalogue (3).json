@@ -1,0 +1,1592 @@
+[
+  {
+    "titre": "Meilleur aspirateur robot laveur autonome (2027)",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Fini la corvée de balai et de serpillière : les stations tout-en-un lavent désormais leurs patins à l'eau chaude et vident la poussière pendant 7 semaines.",
+    "podium": [
+      {
+        "nom": "Roborock Qrevo S",
+        "verdict": "Le meilleur équilibre entre puissance d'aspiration, lavage rotatif et prix contenu.",
+        "plus": [
+          "Station auto-lavante et séchante",
+          "Navigation LiDAR ultra-précise",
+          "Application très intuitive"
+        ],
+        "moins": [
+          "Détection des petits câbles perfectible"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Dreame L10s Ultra",
+        "verdict": "Une alternative redoutable souvent proposée à tarif très compétitif.",
+        "plus": [
+          "Caméra intelligente évitant les obstacles",
+          "Dosage automatique du détergent",
+          "Excellente autonomie"
+        ],
+        "moins": [
+          "Réservoir d'eau légèrement plus petit"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Roborock S8 MaxV Ultra",
+        "verdict": "Le sommet technologique pour les grandes maisons sans compromis.",
+        "plus": [
+          "Bras latéral extensible pour les coins",
+          "Lavage à l'eau chaude 60°C",
+          "Aspiration extrême 10 000 Pa"
+        ],
+        "moins": [
+          "Tarif élevé et station imposante"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Privilégiez une station avec séchage à air chaud pour éviter les odeurs d'humidité.",
+      "Vérifiez la hauteur du robot (environ 9,7 cm) pour qu'il passe sous vos meubles.",
+      "Optez pour des patins rotatifs plutôt qu'une simple lingette traînante."
+    ]
+  },
+  {
+    "titre": "Meilleur Air Fryer double bac grande capacité",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "La friteuse sans huile à deux tiroirs permet de cuire simultanément viande et accompagnement tout en réduisant de 75 % les matières grasses.",
+    "podium": [
+      {
+        "nom": "Ninja Foodi Dual Zone AF300EU",
+        "verdict": "La référence absolue grâce à sa fonction Sync qui synchronise la fin de cuisson des deux bacs.",
+        "plus": [
+          "2 tiroirs indépendants de 3,8 L chacun",
+          "Fonction Sync et Match ultra-pratiques",
+          "Nettoyage très facile au lave-vaisselle"
+        ],
+        "moins": [
+          "Encombrement notable sur le plan de travail"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Moulinex Easy Fry Dual",
+        "verdict": "Un modèle français bien pensé avec un tiroir XXL et un tiroir standard.",
+        "plus": [
+          "Tiroir asymétrique pratique pour un poulet entier",
+          "Interface tactile claire",
+          "Bon rapport qualité/prix"
+        ],
+        "moins": [
+          "Ventilation légèrement plus sonore"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Ninja Foodi FlexDrawer 10,4 L",
+        "verdict": "Idéal pour les familles nombreuses grâce à sa paroi amovible transformant deux bacs en une zone géante.",
+        "plus": [
+          "Capacité modulable unique de 10,4 L",
+          "Montée en température ultra-rapide",
+          "Finitions très robustes"
+        ],
+        "moins": [
+          "Nécessite un grand espace sur le plan de travail"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Choisissez une capacité minimale de 7,5 L pour cuisiner pour 4 personnes.",
+      "La fonction de synchronisation des fins de cuisson est indispensable sur un double bac.",
+      "Vérifiez que les grilles et tiroirs passent au lave-vaisselle."
+    ]
+  },
+  {
+    "titre": "Meilleur casque Bluetooth à réduction de bruit active",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Que ce soit dans le train, l'avion ou un open space bruyant, un bon casque ANC isole instantanément du brouhaha ambiant.",
+    "podium": [
+      {
+        "nom": "Sony WH-1000XM5",
+        "verdict": "La référence incontournable combinant la meilleure réduction de bruit du marché et un confort plume.",
+        "plus": [
+          "Isolation phonique bluffante dans les graves et voix",
+          "30 heures d'autonomie avec charge rapide",
+          "Connexion multipoint fluide"
+        ],
+        "moins": [
+          "Ne se plie pas à plat comme le XM4"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Soundcore Space One",
+        "verdict": "Le champion des petits budgets offrant 85 % des performances des modèles trois fois plus chers.",
+        "plus": [
+          "Réduction de bruit efficace dans les transports",
+          "40 heures d'autonomie avec ANC",
+          "Confortable même avec des lunettes"
+        ],
+        "moins": [
+          "Qualité des micros moyenne en extérieur venteux"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Bose QuietComfort Ultra",
+        "verdict": "Le summum du confort et de l'audio spatial immersif pour les longs voyages.",
+        "plus": [
+          "Coussinets ultra-moelleux sans pression",
+          "Mode immersion sonore bluffant",
+          "Arceau pliable compact"
+        ],
+        "moins": [
+          "Autonomie limitée à 24 heures"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Testez le poids et la pression de l'arceau si vous portez des lunettes.",
+      "Privilégiez le Bluetooth multipoint pour basculer entre ordinateur et smartphone.",
+      "Une autonomie d'au moins 25 heures évite les recharges fréquentes."
+    ]
+  },
+  {
+    "titre": "Meilleur fauteuil ergonomique pour le télétravail",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Passer 8 heures par jour assis exige un soutien lombaire dynamique et des accoudoirs réglables pour prévenir les douleurs dorsales.",
+    "podium": [
+      {
+        "nom": "Sihoo M57",
+        "verdict": "Le best-seller incontesté pour équiper son bureau à domicile sans se ruiner.",
+        "plus": [
+          "Dossier et assise en maille respirante",
+          "Soutien lombaire réglable en hauteur et profondeur",
+          "Accoudoirs 3D ajustables"
+        ],
+        "moins": [
+          "Design sobre très classique"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Songmics OBG56B",
+        "verdict": "Une option économique fiable pour les sessions de travail modérées.",
+        "plus": [
+          "Bon maintien du haut du dos",
+          "Montage rapide en 20 minutes",
+          "Roulettes silencieuses"
+        ],
+        "moins": [
+          "Réglages moins précis que sur le Sihoo M57"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Herman Miller Aeron",
+        "verdict": "La légende ergonomique garantie 12 ans qui équipe les plus grands studios mondiaux.",
+        "plus": [
+          "Durabilité exceptionnelle sur plus de 15 ans",
+          "Soutien PostureFit SL sur-mesure",
+          "3 tailles disponibles selon votre morphologie"
+        ],
+        "moins": [
+          "Investissement très élevé"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Exigez des accoudoirs réglables au minimum en hauteur (3D idéalement).",
+      "Une assise en maille tendue évite la transpiration en été.",
+      "Vérifiez la présence d'un soutien lombaire ajustable indépendamment du dossier."
+    ]
+  },
+  {
+    "titre": "Meilleure montre connectée GPS pour la course à pied",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Suivre son allure, sa fréquence cardiaque et sa récupération permet de progresser sans se blesser.",
+    "podium": [
+      {
+        "nom": "Garmin Forerunner 255",
+        "verdict": "La montre running par excellence avec GPS multi-bandes ultra-précis et autonomie de deux semaines.",
+        "plus": [
+          "GPS double fréquence d'une précision chirurgicale",
+          "Jusqu'à 14 jours d'autonomie",
+          "Suggestions d'entraînements quotidiens"
+        ],
+        "moins": [
+          "Écran transflectif moins lumineux que l'AMOLED"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Coros Pace 3",
+        "verdict": "La plus légère du marché (30 g) avec un rapport fonctionnalités/prix imbattable.",
+        "plus": [
+          "Poids plume imperceptible au poignet",
+          "Autonomie record de 17 jours",
+          "Application d'analyse très complète"
+        ],
+        "moins": [
+          "Moins de fonctions connectées urbaines (paiement)"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Garmin Forerunner 965",
+        "verdict": "Le modèle ultime avec écran AMOLED haute définition et cartographie couleur intégrée.",
+        "plus": [
+          "Cartographie complète au poignet pour le trail",
+          "Écran AMOLED superbe même en plein soleil",
+          "Métriques de récupération avancées"
+        ],
+        "moins": [
+          "Tarif élevé pour un usage uniquement sur route"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Le GPS multi-bandes est essentiel si vous courez en ville ou en forêt dense.",
+      "Privilégiez les boutons physiques aux écrans 100 % tactiles sous la pluie.",
+      "Vérifiez l'autonomie réelle avec GPS activé (minimum 20 heures)."
+    ]
+  },
+  {
+    "titre": "Meilleure machine à café automatique avec broyeur",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "De'Longhi Magnifica S",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Krups Essential",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Jura E8",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur aspirateur balai sans fil puissant",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Dyson V8",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Tineco Pure One S11",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Dyson V15 Detect",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur purificateur d'air silencieux anti-allergies",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Levoit Core 300S",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Xiaomi Smart Air Purifier 4",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Dyson Purifier Cool",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur défroisseur vapeur portable de voyage",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Philips Steam&Go",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Calor Access Steam",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "SteamOne S-Nomad",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure serrure connectée sans changer de cylindre",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Nuki Smart Lock Pro",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "SwitchBot Lock Pro",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Yale Linus Smart Lock",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur thermostat connecté pour économiser le chauffage",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Netatmo Thermostat",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Tado V3+",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Google Nest Learning",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure caméra de surveillance extérieure sans fil",
+    "categorie": "Maison",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie maison, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "eufyCam 2C Pro",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Tapo C420S2",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Arlo Pro 5",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure liseuse numérique étanche avec éclairage",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Kindle Paperwhite",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Kobo Clara BW",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Kindle Scribe",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur vidéoprojecteur portable compact Full HD",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "XGIMI MoGo 2 Pro",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Anker Nebula Capsule 3",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "XGIMI Horizon Pro",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure enceinte Bluetooth portable étanche",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "JBL Charge 5",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Soundcore Motion+",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Bose SoundLink Max",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleurs écouteurs sans fil à réduction de bruit",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Apple AirPods Pro 2",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Nothing Ear (a)",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Sony WF-1000XM5",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure batterie externe haute capacité PC et mobile",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Anker 737 PowerCore",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "INIU Power Bank 20000",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Ugreen Nexode Power Bank",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur disque dur SSD externe rapide et antichoc",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Samsung T7 Shield",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Crucial X9 Pro",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "SanDisk Extreme Pro",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur routeur Wi-Fi 6 Mesh pour toute la maison",
+    "categorie": "Tech",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie tech, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "TP-Link Deco X50",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Mercusys Halo H80X",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Asus ZenWiFi XT9",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Top 3 des bureaux assis-debout électriques",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "FlexiSpot E7",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Sanodesk QS1",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "FlexiSpot E7 Pro",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur bras articulé pour écran PC lourd",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Ergotron LX",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Invision MX450",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Ergotron HX",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure souris verticale ergonomique sans fil",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Logitech Lift",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Anker Verticale",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech MX Vertical",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur clavier ergonomique silencieux pour travailler",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Logitech MX Mechanical",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech Ergo K860",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Keychron Q1 Pro",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure barre lumineuse d'écran anti-reflets",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "BenQ ScreenBar Halo",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Xiaomi Mi Computer Light Bar",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "BenQ ScreenBar Pro",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure webcam 4K avec micro antibruit",
+    "categorie": "Bureau",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie bureau, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Logitech Brio 4K",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Anker PowerConf C200",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Insta360 Link",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur tapis de marche pliable sous bureau",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie sport, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "WalkingPad A1 Pro",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "UREVO Tapis Pliable",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "WalkingPad R2",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure paire d'haltères réglables gain de place",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie sport, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Bowflex SelectTech 552i",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Ativafit 25 kg",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Nuobell 32 kg",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur pistolet de massage musculaire récupération",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie sport, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Theragun Prime",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Renpho R3 Mini",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Theragun PRO",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleur vélo d'appartement pliable silencieux",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie sport, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Ultrasport F-Bike",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Cecotec DrumFit",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Schwinn IC8",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  },
+  {
+    "titre": "Meilleure balance connectée impédancemètre",
+    "categorie": "Sport",
+    "maj": "2 janvier 2027",
+    "image": "",
+    "intro": "Notre sélection comparative complète pour choisir le modèle le plus fiable et durable dans la catégorie sport, adaptée à tous les budgets.",
+    "podium": [
+      {
+        "nom": "Withings Body Smart",
+        "verdict": "Le choix équilibré qui offre les meilleures performances au quotidien sans surcoût inutile.",
+        "plus": [
+          "Excellente fiabilité reconnue",
+          "Prise en main simple et rapide",
+          "Très bon rapport performances/prix"
+        ],
+        "moins": [
+          "Ruptures de stock fréquentes"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Renpho Balance Connectée",
+        "verdict": "L'alternative économique idéale pour s'équiper efficacement avec un budget maîtrisé.",
+        "plus": [
+          "Tarif très accessible",
+          "Fonctions essentielles bien maîtrisées",
+          "Format pratique"
+        ],
+        "moins": [
+          "Finitions plus simples que le n°1"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Withings Body Scan",
+        "verdict": "La référence haut de gamme destinée aux utilisateurs exigeants recherchant le maximum de fonctionnalités.",
+        "plus": [
+          "Performances et matériaux supérieurs",
+          "Durabilité exemplaire",
+          "Équipement complet"
+        ],
+        "moins": [
+          "Budget conséquent"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Vérifiez la disponibilité des pièces détachées et la durée de garantie constructeur.",
+      "Comparez les dimensions et le poids selon votre espace de rangement.",
+      "Consultez les avis vérifiés récents sur Amazon avant de finaliser votre choix."
+    ]
+  }
+]
