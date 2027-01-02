@@ -1,4 +1,1535 @@
 [
+  {
+    "titre": "Meilleure poêle antiadhésive : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Tefal Ingenio Expertise. Pour les œufs et les cuissons délicates, à feu doux ou moyen.",
+    "intro": "Pour les œufs et les cuissons délicates, à feu doux ou moyen. Vérifiez la compatibilité avec votre plaque et évitez de chauffer à vide. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Tefal Ingenio Expertise",
+        "verdict": "Pratique dans une petite cuisine grâce à sa poignée amovible.",
+        "plus": [
+          "Rangement compact",
+          "Passe au four sans la poignée"
+        ],
+        "moins": [
+          "Poignée vendue à part sur certains lots"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "De Buyer Choc Extreme",
+        "verdict": "Le choix d’un corps en aluminium épais.",
+        "plus": [
+          "Chauffe homogène",
+          "Fabrication robuste"
+        ],
+        "moins": [
+          "Prix élevé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA Hemkomst",
+        "verdict": "Une option en inox revêtu pour un budget contenu.",
+        "plus": [
+          "Prix accessible",
+          "Compatible induction"
+        ],
+        "moins": [
+          "Revêtement à ménager, comme tout antiadhésif"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Compatibilité induction",
+      "Diamètre adapté au foyer",
+      "Épaisseur du fond"
+    ]
+  },
+  {
+    "titre": "Meilleures serviettes de bain : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : IKEA Vinarn. Le grammage aide à arbitrer entre moelleux et rapidité de séchage.",
+    "intro": "Le grammage aide à arbitrer entre moelleux et rapidité de séchage. Lavez-les avant la première utilisation et limitez l’adoucissant. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "IKEA Vinarn",
+        "verdict": "Moelleuse et abordable.",
+        "plus": [
+          "Bon rapport volume-prix",
+          "Facile à remplacer"
+        ],
+        "moins": [
+          "Sèche plus lentement qu’une serviette fine"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Linvosges éponge unie",
+        "verdict": "Pour privilégier la finition et le confort.",
+        "plus": [
+          "Large choix de coloris",
+          "Toucher dense"
+        ],
+        "moins": [
+          "Budget supérieur"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Decathlon serviette microfibre",
+        "verdict": "Pour le sport et le voyage.",
+        "plus": [
+          "Sèche vite",
+          "Compacte"
+        ],
+        "moins": [
+          "Toucher moins agréable que le coton"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Grammage en g/m²",
+      "Matière",
+      "Temps de séchage"
+    ]
+  },
+  {
+    "titre": "Meilleur oreiller : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Tempur Original. Le bon oreiller dépend surtout de votre position de sommeil.",
+    "intro": "Le bon oreiller dépend surtout de votre position de sommeil. En cas de douleurs persistantes, parlez-en à un professionnel de santé. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Tempur Original",
+        "verdict": "Pour ceux qui aiment un soutien ergonomique et ferme.",
+        "plus": [
+          "Maintien marqué",
+          "Forme cervicale"
+        ],
+        "moins": [
+          "Sensation qui ne plaît pas à tous"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Dodo Anti-acariens",
+        "verdict": "Un oreiller classique et économique.",
+        "plus": [
+          "Lavable selon l’étiquette",
+          "Prix doux"
+        ],
+        "moins": [
+          "Soutien limité pour certains dormeurs"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Emma Oreiller",
+        "verdict": "Pour ajuster la hauteur selon ses préférences.",
+        "plus": [
+          "Couches modulables",
+          "Housse lavable"
+        ],
+        "moins": [
+          "Assez cher"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Position de sommeil",
+      "Hauteur et fermeté",
+      "Entretien"
+    ]
+  },
+  {
+    "titre": "Meilleure bouilloire électrique : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Bosch DesignLine TWK8613P. Capacité et facilité de détartrage priment sur le design.",
+    "intro": "Capacité et facilité de détartrage priment sur le design. Ne remplissez que le volume nécessaire pour économiser l’énergie. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Bosch DesignLine TWK8613P",
+        "verdict": "Pour régler la température des thés.",
+        "plus": [
+          "Plusieurs températures",
+          "Finition soignée"
+        ],
+        "moins": [
+          "Plus chère qu’un modèle simple"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Russell Hobbs Inspire",
+        "verdict": "Une bouilloire simple pour tous les jours.",
+        "plus": [
+          "Utilisation intuitive",
+          "Grande capacité"
+        ],
+        "moins": [
+          "Pas de réglage de température"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Philips Série 3000",
+        "verdict": "Un choix sobre à budget modéré.",
+        "plus": [
+          "Filtre anticalcaire",
+          "Prise en main simple"
+        ],
+        "moins": [
+          "Fonctions basiques"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Capacité",
+      "Réglage de température",
+      "Détartrage"
+    ]
+  },
+  {
+    "titre": "Meilleur couteau de chef : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Victorinox Fibrox 20 cm. Un bon couteau doit être confortable et régulièrement affûté.",
+    "intro": "Un bon couteau doit être confortable et régulièrement affûté. Lavez-le à la main pour préserver le tranchant. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Victorinox Fibrox 20 cm",
+        "verdict": "Le meilleur point de départ.",
+        "plus": [
+          "Léger",
+          "Bon rapport qualité-prix"
+        ],
+        "moins": [
+          "Esthétique basique"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Wüsthof Classic 20 cm",
+        "verdict": "Pour une prise en main équilibrée et durable.",
+        "plus": [
+          "Lame forgée",
+          "Finition robuste"
+        ],
+        "moins": [
+          "Prix élevé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA Vardagen",
+        "verdict": "Pour s’équiper à petit prix.",
+        "plus": [
+          "Très abordable",
+          "Polyvalent"
+        ],
+        "moins": [
+          "Tenue du tranchant plus modeste"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Prise en main",
+      "Longueur de lame",
+      "Facilité d’affûtage"
+    ]
+  },
+  {
+    "titre": "Meilleur étendoir à linge : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Leifheit Pegasus 180 Solid. Choisissez selon la place disponible et le volume de linge.",
+    "intro": "Choisissez selon la place disponible et le volume de linge. Aérez la pièce pour limiter l’humidité. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Leifheit Pegasus 180 Solid",
+        "verdict": "Le classique des familles.",
+        "plus": [
+          "Grande longueur d’étendage",
+          "Repliable"
+        ],
+        "moins": [
+          "Prend de la place ouvert"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Vileda Surprise",
+        "verdict": "Un modèle extensible et flexible.",
+        "plus": [
+          "Largeur ajustable",
+          "Accroches pour petites pièces"
+        ],
+        "moins": [
+          "Mécanisme à manipuler avec soin"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA Mulig",
+        "verdict": "Pour les petits besoins.",
+        "plus": [
+          "Compact",
+          "Peu coûteux"
+        ],
+        "moins": [
+          "Capacité limitée"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Longueur d’étendage",
+      "Stabilité",
+      "Encombrement replié"
+    ]
+  },
+  {
+    "titre": "Meilleur balai serpillière : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Vileda Turbo. Un système facile à essorer rend le ménage moins pénible.",
+    "intro": "Un système facile à essorer rend le ménage moins pénible. Vérifiez la compatibilité avec votre sol, surtout s’il s’agit de parquet. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Vileda Turbo",
+        "verdict": "L’essorage à pédale sans effort des mains.",
+        "plus": [
+          "Humidité contrôlable",
+          "Recharge facile à trouver"
+        ],
+        "moins": [
+          "Seau volumineux"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Leifheit Clean Twist M",
+        "verdict": "Un système rotatif confortable.",
+        "plus": [
+          "Essorage sans se baisser",
+          "Tête plate"
+        ],
+        "moins": [
+          "Coût supérieur"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Spontex Full Action",
+        "verdict": "La solution simple et légère.",
+        "plus": [
+          "Maniable",
+          "Abordable"
+        ],
+        "moins": [
+          "Essorage moins pratique"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Type de sol",
+      "Essorage",
+      "Prix des recharges"
+    ]
+  },
+  {
+    "titre": "Meilleures boîtes de conservation : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Pyrex Cook & Go. L’étanchéité et la matière déterminent l’usage.",
+    "intro": "L’étanchéité et la matière déterminent l’usage. Vérifiez les consignes pour le four, le micro-ondes et le congélateur. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Pyrex Cook & Go",
+        "verdict": "Le verre pour conserver et réchauffer.",
+        "plus": [
+          "Ne retient pas les odeurs",
+          "Étanche avec joint en bon état"
+        ],
+        "moins": [
+          "Lourd"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Sistema KLIP IT",
+        "verdict": "Pour transporter ses repas.",
+        "plus": [
+          "Léger",
+          "Nombreux formats"
+        ],
+        "moins": [
+          "Le plastique peut se colorer"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA 365+",
+        "verdict": "Un système modulaire économique.",
+        "plus": [
+          "Formats combinables",
+          "Verre ou plastique"
+        ],
+        "moins": [
+          "Couvercles vendus séparément"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Matière",
+      "Étanchéité",
+      "Compatibilité avec les appareils"
+    ]
+  },
+  {
+    "titre": "Meilleure gourde réutilisable : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Qwetch inox isotherme. Poids, isolation et nettoyage sont les vrais arbitrages.",
+    "intro": "Poids, isolation et nettoyage sont les vrais arbitrages. Rincez et séchez la gourde régulièrement. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Qwetch inox isotherme",
+        "verdict": "Pour garder une boisson fraîche ou chaude.",
+        "plus": [
+          "Isolation",
+          "Inox robuste"
+        ],
+        "moins": [
+          "Plus lourde qu’une simple bouteille"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "SIGG Traveller",
+        "verdict": "Une gourde légère en aluminium.",
+        "plus": [
+          "Facile à transporter",
+          "Nombreux bouchons compatibles"
+        ],
+        "moins": [
+          "Non isotherme"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Nalgene Wide Mouth 1 L",
+        "verdict": "Pour le sport et la randonnée.",
+        "plus": [
+          "Grande ouverture",
+          "Très résistante"
+        ],
+        "moins": [
+          "Non isotherme"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Capacité",
+      "Isolation",
+      "Facilité de nettoyage"
+    ]
+  },
+  {
+    "titre": "Meilleur parapluie : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Blunt Metro. La résistance au vent compte plus que l’apparence.",
+    "intro": "La résistance au vent compte plus que l’apparence. Aucun parapluie ne résiste à toutes les rafales. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Blunt Metro",
+        "verdict": "Conçu pour mieux tenir face au vent.",
+        "plus": [
+          "Structure solide",
+          "Bords arrondis"
+        ],
+        "moins": [
+          "Cher"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Knirps T.200",
+        "verdict": "Un pliant automatique pratique.",
+        "plus": [
+          "Ouverture et fermeture automatiques",
+          "Compact"
+        ],
+        "moins": [
+          "Surface couverte limitée"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Decathlon parapluie de golf Inesis",
+        "verdict": "Grande protection à prix contenu.",
+        "plus": [
+          "Large envergure",
+          "Bon budget"
+        ],
+        "moins": [
+          "Peu pratique dans les transports"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Résistance au vent",
+      "Dimensions pliées",
+      "Diamètre ouvert"
+    ]
+  },
+  {
+    "titre": "Meilleure batterie externe : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Anker Nano 10K 45 W à câble intégré. Une capacité de 10 000 mAh convient à la plupart des journées.",
+    "intro": "Une capacité de 10 000 mAh convient à la plupart des journées. En avion, gardez-la en cabine et consultez les règles de la compagnie. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Anker Nano 10K 45 W à câble intégré",
+        "verdict": "Notre choix compact pour le quotidien.",
+        "plus": [
+          "Câble USB-C rétractable",
+          "Charge rapide"
+        ],
+        "moins": [
+          "Câble non remplaçable"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Anker 737 PowerCore 24K",
+        "verdict": "Pour alimenter aussi un ordinateur portable.",
+        "plus": [
+          "Jusqu’à 140 W",
+          "Grande capacité"
+        ],
+        "moins": [
+          "Lourde et chère"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "UGREEN Nexode 20 000 mAh",
+        "verdict": "Le compromis pour plusieurs appareils.",
+        "plus": [
+          "Grande réserve",
+          "Plusieurs ports"
+        ],
+        "moins": [
+          "Encombrante en poche"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Capacité en Wh",
+      "Puissance USB-C PD",
+      "Poids"
+    ]
+  },
+  {
+    "titre": "Meilleur chargeur USB-C : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Anker Nano II 65 W. Choisissez la puissance selon votre plus gros appareil.",
+    "intro": "Choisissez la puissance selon votre plus gros appareil. Le câble doit lui aussi accepter la puissance visée. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Anker Nano II 65 W",
+        "verdict": "Un chargeur unique pour téléphone et ordinateur léger.",
+        "plus": [
+          "Compact",
+          "Puissant"
+        ],
+        "moins": [
+          "Câble non fourni"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "UGREEN Nexode 100 W",
+        "verdict": "Pour charger plusieurs appareils.",
+        "plus": [
+          "Plusieurs ports",
+          "Forte puissance"
+        ],
+        "moins": [
+          "Puissance partagée entre les ports"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Apple adaptateur USB-C 20 W",
+        "verdict": "Simple et suffisant pour un iPhone.",
+        "plus": [
+          "Petit format",
+          "Marque d’origine"
+        ],
+        "moins": [
+          "Un seul port"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Puissance",
+      "Nombre de ports",
+      "Normes PD et PPS"
+    ]
+  },
+  {
+    "titre": "Meilleur câble USB-C : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Anker 333 USB-C vers USB-C. Tous les câbles USB-C n’offrent pas les mêmes débits.",
+    "intro": "Tous les câbles USB-C n’offrent pas les mêmes débits. Lisez séparément la puissance de charge et la vitesse de transfert. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Anker 333 USB-C vers USB-C",
+        "verdict": "Le câble tressé pour la charge courante.",
+        "plus": [
+          "Jusqu’à 100 W",
+          "Résistant"
+        ],
+        "moins": [
+          "Transferts limités à l’USB 2.0"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "UGREEN USB4 40 Gbit/s",
+        "verdict": "Pour les SSD et les écrans.",
+        "plus": [
+          "Débit élevé",
+          "Forte puissance"
+        ],
+        "moins": [
+          "Court et plus rigide"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Apple câble de recharge USB-C 60 W",
+        "verdict": "Une solution souple pour les appareils Apple.",
+        "plus": [
+          "Gaine tressée",
+          "Simple"
+        ],
+        "moins": [
+          "Transferts en USB 2.0"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Puissance",
+      "Débit",
+      "Longueur"
+    ]
+  },
+  {
+    "titre": "Meilleurs écouteurs sans fil : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Sony WF-1000XM5. Le confort et l’écosystème pèsent autant que le son.",
+    "intro": "Le confort et l’écosystème pèsent autant que le son. Écoutez à volume modéré. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Sony WF-1000XM5",
+        "verdict": "Pour une réduction de bruit soignée.",
+        "plus": [
+          "Son détaillé",
+          "Bonne isolation"
+        ],
+        "moins": [
+          "Prix élevé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Apple AirPods Pro 3",
+        "verdict": "Le choix naturel avec un iPhone.",
+        "plus": [
+          "Intégration Apple",
+          "Réduction de bruit"
+        ],
+        "moins": [
+          "Moins de fonctions sur Android"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Nothing Ear (a)",
+        "verdict": "Une alternative plus abordable.",
+        "plus": [
+          "Réduction de bruit",
+          "Design original"
+        ],
+        "moins": [
+          "Performances en appel variables"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Confort",
+      "Compatibilité",
+      "Autonomie"
+    ]
+  },
+  {
+    "titre": "Meilleure souris sans fil : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Logitech MX Master 3S. La forme doit convenir à votre main.",
+    "intro": "La forme doit convenir à votre main. Essayez-la si possible, surtout en usage prolongé. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Logitech MX Master 3S",
+        "verdict": "Pour le travail intensif.",
+        "plus": [
+          "Confortable",
+          "Molettes efficaces"
+        ],
+        "moins": [
+          "Volumineuse, pensée pour droitiers"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech M720 Triathlon",
+        "verdict": "Polyvalente sur plusieurs appareils.",
+        "plus": [
+          "Multi-appareil",
+          "Longue autonomie à pile"
+        ],
+        "moins": [
+          "Conception vieillissante"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech M185",
+        "verdict": "L’essentiel à petit prix.",
+        "plus": [
+          "Abordable",
+          "Compacte"
+        ],
+        "moins": [
+          "Récepteur USB obligatoire"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Forme",
+      "Connexion",
+      "Autonomie"
+    ]
+  },
+  {
+    "titre": "Meilleur clavier sans fil : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Logitech MX Keys S. Disposition AZERTY et encombrement sont à vérifier avant l’achat.",
+    "intro": "Disposition AZERTY et encombrement sont à vérifier avant l’achat. Choisissez le format selon votre usage du pavé numérique. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Logitech MX Keys S",
+        "verdict": "Pour une frappe confortable au bureau.",
+        "plus": [
+          "Rétroéclairage",
+          "Multi-appareil"
+        ],
+        "moins": [
+          "Cher"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech K380",
+        "verdict": "Un petit clavier nomade.",
+        "plus": [
+          "Compact",
+          "Multi-appareil"
+        ],
+        "moins": [
+          "Pas de pavé numérique"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Logitech K270",
+        "verdict": "Le modèle complet et économique.",
+        "plus": [
+          "Pavé numérique",
+          "Longue autonomie"
+        ],
+        "moins": [
+          "Pas de rétroéclairage"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Disposition AZERTY",
+      "Format",
+      "Connexion"
+    ]
+  },
+  {
+    "titre": "Meilleure multiprise parafoudre : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : APC Essential SurgeArrest PM5. Elle limite le risque de surtension sans le supprimer.",
+    "intro": "Elle limite le risque de surtension sans le supprimer. Respectez la puissance maximale et ne branchez pas des multiprises en cascade. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "APC Essential SurgeArrest PM5",
+        "verdict": "Pour un coin bureau.",
+        "plus": [
+          "Protection parafoudre",
+          "Marque spécialisée"
+        ],
+        "moins": [
+          "Aspect massif"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Brennenstuhl Premium-Line",
+        "verdict": "Un modèle robuste à interrupteur.",
+        "plus": [
+          "Interrupteur",
+          "Construction solide"
+        ],
+        "moins": [
+          "Vérifier la version parafoudre"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Legrand multiprise parafoudre",
+        "verdict": "Pour les installations domestiques courantes.",
+        "plus": [
+          "Facile à trouver",
+          "Sécurité enfants"
+        ],
+        "moins": [
+          "Fonctions variables selon la référence"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Protection parafoudre",
+      "Puissance maximale",
+      "Nombre de prises"
+    ]
+  },
+  {
+    "titre": "Meilleure clé USB : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : SanDisk Ultra Dual Drive Go. Capacité, connecteur et vitesse d’écriture guident le choix.",
+    "intro": "Capacité, connecteur et vitesse d’écriture guident le choix. Une clé ne doit jamais être votre unique sauvegarde. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "SanDisk Ultra Dual Drive Go",
+        "verdict": "Pour passer du téléphone à l’ordinateur.",
+        "plus": [
+          "USB-A et USB-C",
+          "Compacte"
+        ],
+        "moins": [
+          "Écriture modeste"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Samsung Bar Plus",
+        "verdict": "Une clé métallique robuste.",
+        "plus": [
+          "Boîtier solide",
+          "Bonne lecture"
+        ],
+        "moins": [
+          "USB-A sur la version classique"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Kingston DataTraveler Exodia",
+        "verdict": "Pour dépanner à petit prix.",
+        "plus": [
+          "Abordable",
+          "Capuchon protecteur"
+        ],
+        "moins": [
+          "Vitesse limitée"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Connecteur",
+      "Vitesse d’écriture",
+      "Capacité"
+    ]
+  },
+  {
+    "titre": "Meilleure carte microSD : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Samsung Pro Plus. Vérifiez la classe demandée par votre appareil.",
+    "intro": "Vérifiez la classe demandée par votre appareil. Achetez chez un vendeur fiable pour éviter les contrefaçons. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Samsung Pro Plus",
+        "verdict": "Pour la vidéo et les consoles portables compatibles.",
+        "plus": [
+          "Rapide",
+          "Polyvalente"
+        ],
+        "moins": [
+          "Plus chère"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "SanDisk Extreme",
+        "verdict": "Un choix répandu pour les caméras.",
+        "plus": [
+          "Classe A2",
+          "Vidéo 4K"
+        ],
+        "moins": [
+          "Vitesse maximale dépendante du lecteur"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Kingston Canvas Select Plus",
+        "verdict": "Pour le stockage courant.",
+        "plus": [
+          "Prix contenu",
+          "Adaptateur selon version"
+        ],
+        "moins": [
+          "Moins adaptée aux usages exigeants"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Classes U3, V30 et A2",
+      "Compatibilité",
+      "Capacité. La Nintendo Switch 2 exige une microSD Express"
+    ]
+  },
+  {
+    "titre": "Meilleur traqueur Bluetooth : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Apple AirTag. Le réseau de localisation doit correspondre à votre téléphone.",
+    "intro": "Le réseau de localisation doit correspondre à votre téléphone. Ces accessoires ne remplacent pas un GPS en temps réel. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Apple AirTag",
+        "verdict": "Le réflexe pour les utilisateurs d’iPhone.",
+        "plus": [
+          "Vaste réseau Localiser",
+          "Pile remplaçable"
+        ],
+        "moins": [
+          "Support nécessaire pour l’attacher"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Samsung Galaxy SmartTag2",
+        "verdict": "Pour les smartphones Galaxy.",
+        "plus": [
+          "Anneau intégré",
+          "Bonne autonomie"
+        ],
+        "moins": [
+          "Réservé à Samsung"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Chipolo Pop",
+        "verdict": "Une alternative compatible avec les réseaux Apple ou Google.",
+        "plus": [
+          "Trou d’attache",
+          "Sonnerie"
+        ],
+        "moins": [
+          "Un seul réseau actif à la fois"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Compatibilité",
+      "Autonomie",
+      "Fixation"
+    ]
+  },
+  {
+    "titre": "Meilleures piles AA : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Panasonic Eneloop. Rechargeables pour les usages fréquents, alcalines pour le dépannage.",
+    "intro": "Rechargeables pour les usages fréquents, alcalines pour le dépannage. Rapportez les piles usagées en point de collecte. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Panasonic Eneloop",
+        "verdict": "Les rechargeables de référence pour le quotidien.",
+        "plus": [
+          "Faible autodécharge",
+          "Nombreux cycles"
+        ],
+        "moins": [
+          "Chargeur nécessaire"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Duracell Plus AA",
+        "verdict": "Des alcalines faciles à trouver.",
+        "plus": [
+          "Prêtes à l’emploi",
+          "Polyvalentes"
+        ],
+        "moins": [
+          "Non rechargeables"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA Ladda",
+        "verdict": "Des rechargeables économiques.",
+        "plus": [
+          "Prix accessible",
+          "Réutilisables"
+        ],
+        "moins": [
+          "Chargeur vendu à part"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Rechargeable ou non",
+      "Capacité",
+      "Fréquence d’usage"
+    ]
+  },
+  {
+    "titre": "Meilleur papier toilette : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Lotus Confort. Comparez le prix au mètre plutôt qu’au rouleau.",
+    "intro": "Comparez le prix au mètre plutôt qu’au rouleau. Avec une fosse septique, vérifiez les indications du fabricant. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Lotus Confort",
+        "verdict": "Pour la douceur.",
+        "plus": [
+          "Agréable",
+          "Largement distribué"
+        ],
+        "moins": [
+          "Coût variable"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Le Trèfle Maxi Feuille",
+        "verdict": "Pour espacer les changements de rouleau.",
+        "plus": [
+          "Rouleaux généreux",
+          "Disponible en grande surface"
+        ],
+        "moins": [
+          "Vérifier le diamètre pour votre dévidoir"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Moltonel papier toilette",
+        "verdict": "Une option épaisse.",
+        "plus": [
+          "Confortable",
+          "Résistant"
+        ],
+        "moins": [
+          "Consommation d’espace en stock"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Prix au mètre",
+      "Nombre de plis",
+      "Certification FSC ou Ecolabel"
+    ]
+  },
+  {
+    "titre": "Meilleur essuie-tout : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Okay Essuie-tout. Un rouleau absorbant permet d’utiliser moins de feuilles.",
+    "intro": "Un rouleau absorbant permet d’utiliser moins de feuilles. Pour de nombreuses tâches, un torchon reste une bonne alternative. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Okay Essuie-tout",
+        "verdict": "Le classique polyvalent.",
+        "plus": [
+          "Absorbant",
+          "Facile à trouver"
+        ],
+        "moins": [
+          "Prix variable"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Sopalin Maxi",
+        "verdict": "Pour les usages fréquents.",
+        "plus": [
+          "Long rouleau",
+          "Pratique"
+        ],
+        "moins": [
+          "Encombrant"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Lotus Just-1",
+        "verdict": "Pour limiter le nombre de feuilles utilisées.",
+        "plus": [
+          "Grandes feuilles",
+          "Résistant"
+        ],
+        "moins": [
+          "Plus cher à l’achat"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Prix au mètre",
+      "Absorption",
+      "Résistance humide"
+    ]
+  },
+  {
+    "titre": "Meilleur liquide vaisselle : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Paic Citron. Efficacité sur le gras et dosage font la différence.",
+    "intro": "Efficacité sur le gras et dosage font la différence. Portez des gants si votre peau est sensible. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Paic Citron",
+        "verdict": "Un produit courant et économique.",
+        "plus": [
+          "Facile à trouver",
+          "Bon dégraissage"
+        ],
+        "moins": [
+          "Parfum marqué"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Rainett écologique",
+        "verdict": "Pour privilégier une formule écolabellisée.",
+        "plus": [
+          "Ecolabel sur certaines références",
+          "Parfums discrets"
+        ],
+        "moins": [
+          "Peut demander plus de frottage"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "L’Arbre Vert peaux sensibles",
+        "verdict": "Pour les personnes attentives à la composition.",
+        "plus": [
+          "Formule pensée pour la peau",
+          "Ecolabel selon référence"
+        ],
+        "moins": [
+          "Mousse modérée"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Dosage",
+      "Label environnemental",
+      "Tolérance cutanée"
+    ]
+  },
+  {
+    "titre": "Meilleure lessive liquide : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Ariel liquide. Le bon dosage compte autant que la marque.",
+    "intro": "Le bon dosage compte autant que la marque. Adaptez la dose à la dureté de l’eau et à la salissure. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Ariel liquide",
+        "verdict": "Pour le linge très sale.",
+        "plus": [
+          "Bonne polyvalence",
+          "Efficace à basse température selon le fabricant"
+        ],
+        "moins": [
+          "Parfum prononcé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Le Chat Sensitive",
+        "verdict": "Pour le linge du quotidien et les peaux sensibles.",
+        "plus": [
+          "Facile à trouver",
+          "Formule douce"
+        ],
+        "moins": [
+          "Taches tenaces à prétraiter"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "L’Arbre Vert lessive",
+        "verdict": "Une option écolabellisée.",
+        "plus": [
+          "Ecolabel selon référence",
+          "Parfum modéré"
+        ],
+        "moins": [
+          "Performance variable sur les taches"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Prix par lavage",
+      "Type de linge",
+      "Label et composition"
+    ]
+  },
+  {
+    "titre": "Meilleures éponges : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Spontex Stop Graisse. La bonne face abrasive évite de rayer la vaisselle.",
+    "intro": "La bonne face abrasive évite de rayer la vaisselle. Rincez, essorez et remplacez l’éponge régulièrement. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Spontex Stop Graisse",
+        "verdict": "Pour les casseroles grasses.",
+        "plus": [
+          "Facile à rincer",
+          "Bon grattage"
+        ],
+        "moins": [
+          "À éviter sur les surfaces fragiles"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Scotch-Brite Delicate",
+        "verdict": "Pour les revêtements délicats.",
+        "plus": [
+          "Grattage doux",
+          "Bonne prise en main"
+        ],
+        "moins": [
+          "Moins efficace sur le brûlé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Brosse vaisselle IKEA Rinnig",
+        "verdict": "L’alternative qui sèche vite.",
+        "plus": [
+          "Garde les mains hors de l’eau",
+          "Peu coûteuse"
+        ],
+        "moins": [
+          "Moins pratique sur les surfaces planes"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Surface à nettoyer",
+      "Séchage",
+      "Durée de vie"
+    ]
+  },
+  {
+    "titre": "Meilleurs sacs poubelle : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Handy Bag à liens coulissants. Le volume doit correspondre précisément à la poubelle.",
+    "intro": "Le volume doit correspondre précisément à la poubelle. Évitez de surcharger le sac. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Handy Bag à liens coulissants",
+        "verdict": "Pratique pour la cuisine.",
+        "plus": [
+          "Fermeture facile",
+          "Nombreux formats"
+        ],
+        "moins": [
+          "Plus cher que les sacs simples"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Alfapac recyclé",
+        "verdict": "Pour intégrer du plastique recyclé.",
+        "plus": [
+          "Matière recyclée",
+          "Formats variés"
+        ],
+        "moins": [
+          "Résistance variable selon la gamme"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Marque de distributeur renforcée",
+        "verdict": "Le choix budget à vérifier en rayon.",
+        "plus": [
+          "Prix doux",
+          "Disponible facilement"
+        ],
+        "moins": [
+          "Qualité différente selon l’enseigne"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Contenance",
+      "Épaisseur",
+      "Part de matière recyclée"
+    ]
+  },
+  {
+    "titre": "Meilleures ampoules LED : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Philips LED E27. Choisissez la lumière selon les lumens et non les watts.",
+    "intro": "Choisissez la lumière selon les lumens et non les watts. Coupez le courant avant tout remplacement. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Philips LED E27",
+        "verdict": "Le choix polyvalent pour la maison.",
+        "plus": [
+          "Large gamme",
+          "Faible consommation"
+        ],
+        "moins": [
+          "Vérifier la compatibilité variateur"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Osram LED Star",
+        "verdict": "Une alternative économique.",
+        "plus": [
+          "Nombreux culots",
+          "Facile à trouver"
+        ],
+        "moins": [
+          "Versions parfois non dimmables"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "IKEA Solhetta",
+        "verdict": "Des ampoules abordables.",
+        "plus": [
+          "Prix accessible",
+          "Choix de formats"
+        ],
+        "moins": [
+          "Disponibilité surtout chez IKEA"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Lumens",
+      "Température en kelvins",
+      "Culot et variateur"
+    ]
+  },
+  {
+    "titre": "Meilleures pastilles lave-vaisselle : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Finish Ultimate. L’entretien de la machine reste essentiel au résultat.",
+    "intro": "L’entretien de la machine reste essentiel au résultat. Conservez-les hors de portée des enfants. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Finish Ultimate",
+        "verdict": "Pour la vaisselle difficile.",
+        "plus": [
+          "Bon pouvoir nettoyant",
+          "Facile à doser"
+        ],
+        "moins": [
+          "Prix élevé"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Sun Tout en 1",
+        "verdict": "Un compromis courant.",
+        "plus": [
+          "Pratique",
+          "Largement vendu"
+        ],
+        "moins": [
+          "Résidus possibles sur cycle court"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "L’Arbre Vert tablettes",
+        "verdict": "Pour privilégier l’écolabel.",
+        "plus": [
+          "Ecolabel selon référence",
+          "Simple d’emploi"
+        ],
+        "moins": [
+          "Séchage parfois moins brillant"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Prix par lavage",
+      "Dureté de l’eau",
+      "Durée du programme"
+    ]
+  },
+  {
+    "titre": "Meilleures cartouches filtrantes : notre sélection 2027",
+    "categorie": "Maison",
+    "maj": "Janvier 2027",
+    "image": "",
+    "resume": "Notre premier choix : Brita Maxtra Pro. La cartouche doit être compatible avec votre carafe.",
+    "intro": "La cartouche doit être compatible avec votre carafe. Respectez la durée de remplacement et conservez l’eau filtrée au frais. Cette sélection documentaire n’a pas fait l’objet d’essais par LeBonChoixLab.",
+    "podium": [
+      {
+        "nom": "Brita Maxtra Pro",
+        "verdict": "Le choix courant pour les carafes Brita compatibles.",
+        "plus": [
+          "Réduit le calcaire et le goût de chlore",
+          "Facile à trouver"
+        ],
+        "moins": [
+          "Coût récurrent"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "BWT Magnesium Mineralizer",
+        "verdict": "Pour une eau enrichie en magnésium.",
+        "plus": [
+          "Apport de magnésium",
+          "Goût apprécié par certains"
+        ],
+        "moins": [
+          "Compatibilité à vérifier"
+        ],
+        "lien": ""
+      },
+      {
+        "nom": "Philips Micro X-Clean",
+        "verdict": "Pour les carafes Philips compatibles.",
+        "plus": [
+          "Installation simple",
+          "Filtre le chlore"
+        ],
+        "moins": [
+          "Choix limité à certains modèles"
+        ],
+        "lien": ""
+      }
+    ],
+    "criteres": [
+      "Compatibilité",
+      "Durée de vie",
+      "Substances réellement filtrées"
+    ]
+  }
+]
     {
     "titre": "Meilleur nettoyeur détacheur vapeur canapé & tapis (2027)",
     "categorie": "Maison",
